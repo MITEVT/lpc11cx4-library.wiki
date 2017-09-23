@@ -17,9 +17,9 @@ It is possible to get the toolchain up and running on Mac OS X using `brew` (man
 * `git clone --recursive https://github.com/MITEVT/Opel_EE` in any directory. This will download all of the various submodules in the repository containing all Opel_EE projects and the shared FSAE/EVT BMS. Run `make` in the appropriate firmware folder (that has a Makefile) to compile any project.
 
 ## On Mac OS
-*Clone `lpc21isp-master` into Scripts Folder. cd into it and run `make`. Then run `sudo nano /etc/paths`. Then add the path of the  `lpc21isp-master` folder at the bottom of the file. Check that it worked by calling `echo $PATH`
+* Clone `lpc21isp-master` into Scripts Folder. cd into it and run `make`. Then run `sudo nano /etc/paths`. Then add the path of the  `lpc21isp-master` folder at the bottom of the file. Check that it worked by calling `echo $PATH`
 
-*Next to setup gcc to talk with the ARM processor run these commands in the terminal. 
+* Next to setup gcc to talk with the ARM processor run these commands in the terminal. 
 - `brew tap PX4/homebrew-px4`
 - `brew update`
 - `brew install genromfs`
