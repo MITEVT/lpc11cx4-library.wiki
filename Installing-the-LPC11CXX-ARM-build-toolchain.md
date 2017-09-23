@@ -12,11 +12,11 @@ You may need to elevate permissions on the binaries in `lpc21isp` by running `ch
 
 It is possible to get the toolchain up and running on Mac OS X using `brew` (many team members have this setup), but the details are left to the reader. On Windows, the only known way of running the toolchain is via a Unix-based VM. A VMWare image does exist, but due to its large size, has not been uploaded online. Contact [this email](evt-contact@mit.edu) if interested. Username is `evt`, password is the last word in BJT.
 
-###For getting and building EVT modules' firmware
+### For getting and building EVT modules' firmware
 
 * `git clone --recursive https://github.com/MITEVT/Opel_EE` in any directory. This will download all of the various submodules in the repository containing all Opel_EE projects and the shared FSAE/EVT BMS. Run `make` in the appropriate firmware folder (that has a Makefile) to compile any project.
 
-##On Mac OS
+## On Mac OS
 *Clone `lpc21isp-master` into Scripts Folder. cd into it and run `make`. Then run `sudo nano /etc/paths`. Then add the path of the  `lpc21isp-master` folder at the bottom of the file. Check that it worked by calling `echo $PATH`
 
 *Next to setup gcc to talk with the ARM processor run these commands in the terminal. 
