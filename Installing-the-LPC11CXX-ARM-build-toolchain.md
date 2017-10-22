@@ -27,7 +27,7 @@ Next to setup gcc to talk with the ARM processor run these commands in the termi
 - `brew install gcc-arm-none-eabi`
 
 ## On Windows
-1. **Install MinGW.** Go to the [MinGW website](http://www.mingw.org/) and click "Download Installer." Run the installer and make sure the box for "...also install support for the graphical user interface" is checked. After selecting "All packages," scroll down until you find the packages named `mingw32-make`. Right click on each of them and select "Mark for Installation." Go to the Installation menu at the top and click "Apply Changes."
+1. **Install MinGW.** Go to the [MinGW website](http://www.mingw.org/) and click "Download Installer." Run the installer and make sure the box for "...also install support for the graphical user interface" is checked. After selecting "All packages," scroll down until you find the packages named `mingw32-make` or `mingw32-gcc`. Right click on each of them and select "Mark for Installation." Go to the Installation menu at the top and click "Apply Changes."
 2. **Clone LPC21ISP.** Clone the LPC21ISP repository into any directory using `git clone https://github.com/MITEVT/lpc21isp`.
 3. **Add LPC21ISP and MinGW to your path.** Search your computer for "Edit the system environment variables" and select the first option. Click the "Environment Variables" button and select Path. Click "Edit" and then "New". Paste in the path the directory where MinGW installed its binaries, probably `C:\MinGW\bin`. Click "New" again and paste the path to the LPC21ISP repository. You will have to restart your terminal for this to take effect.
 4. **Build LPC21ISP.** In your terminal, navigate to the directory for the LPC21ISP repository. Run `mingw32-make`.
