@@ -1,3 +1,7 @@
+## Using Docker
+
+* Follow instructions [here](https://github.com/MITMotorsports/arm-toolchain-docker), which uses the Docker container [skoppula/arm-toolchain](https://hub.docker.com/r/skoppula/arm-toolchain/)
+
 ## On Ubuntu 16.04 LTS
 
 * First, to get the in-systems programmer for the LPC, `git clone https://github.com/MITEVT/lpc21isp` into any folder (e.g. ~/scripts/). Then `cd` into the directory, e.g., `cd ~/scripts/lpc21isp`. Then build the programmer: `make`. Add the binaries and folder to your `$PATH` by adding the following to your `~/.bashrc`: `export PATH="$PATH:$~/scripts/lpc21isp"`. Update your installed `.bashrc` with `source ~/.bashrc`.
