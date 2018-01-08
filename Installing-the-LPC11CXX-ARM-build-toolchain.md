@@ -41,3 +41,5 @@ Next to setup gcc to talk with the ARM processor run these commands in the termi
 *Note:* Whenever you use a Makefile, you will need to make sure that `COMPORT` is set correctly. To do this, open the Device Manager while the board you are trying to program is plugged in. Under "Ports (COM & LPT)", check what COM number shows up. Set `COMPORT` equal to that in your Makefile (for example, `COMPORT = COM5`).
 
 *Note:* It's unclear whether Powershell implements VT-100 protocol properly, so it is recommended to use [Termite](https://github.com/thestinger/termite) or [Putty](http://www.putty.org/) to communicate over UART, especially if you're using `microrl` like in the BMS.
+
+*Note:* Windows COM ports greater than COM9 must be entered as described [here](https://support.microsoft.com/en-us/help/115831/howto-specify-serial-ports-larger-than-com9). Alternatively, a lower port can be used.
