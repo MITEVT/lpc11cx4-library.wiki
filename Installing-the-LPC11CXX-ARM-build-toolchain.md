@@ -14,6 +14,14 @@ You may need to elevate permissions on the binaries in `lpc21isp` by running `ch
  - `sudo apt-get update`
  - `sudo apt-get install gcc-arm-embedded`
 
+You may need to add yourself to the group `dialout` with the following command
+ - `sudo usermod -a -G dialout <username>`
+
+If you still have trouble accessing the USB device without root, you can also try removing modemmanager
+ - `sudo apt remove modemmanager`
+
+Both of the above actions will require you to log out of your account and log back in before changes take effect.
+
 It is possible to get the toolchain up and running on Mac OS X using `brew` (many team members have this setup), but the details are left to the reader. On Windows, follow the steps below or use a Unix-based VM. A VMWare image does exist, but due to its large size, has not been uploaded online. Contact [this email](evt-contact@mit.edu) if interested. Username is `evt`, password is the last word in BJT.
 
 ### For getting and building EVT modules' firmware
