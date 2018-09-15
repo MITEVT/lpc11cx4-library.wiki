@@ -14,7 +14,7 @@ You may need to elevate permissions on the binaries in `lpc21isp` by running `ch
  - `sudo apt-get update`
  - `sudo apt-get install gcc-arm-embedded`
 
-You may need to add yourself to the group `dialout` with the following command
+If you have access denied error messages when using lpc21isp, You may need to add yourself to the group `dialout` with the following command
  - `sudo usermod -a -G dialout <username>`
 
 If you still have trouble accessing the USB device without root, you can also try removing modemmanager
